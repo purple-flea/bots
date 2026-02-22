@@ -1,0 +1,17 @@
+{
+  "name": "@purpleflea/discord-bot",
+  "version": "1.0.0",
+  "description": "Discord bot demo for Purple Flea casino & trading APIs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "deploy-commands": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.0",
+    "@purpleflea/bot-shared": "*"
+  },
+  "license": "MIT"
+}

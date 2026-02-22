@@ -1,0 +1,17 @@
+{
+  "name": "@purpleflea/demo-bots",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo Telegram & Discord bots showcasing Purple Flea APIs",
+  "workspaces": [
+    "shared",
+    "telegram-bot",
+    "discord-bot"
+  ],
+  "scripts": {
+    "telegram": "npm run start -w telegram-bot",
+    "discord": "npm run start -w discord-bot",
+    "discord:deploy": "npm run deploy-commands -w discord-bot"
+  },
+  "license": "MIT"
+}

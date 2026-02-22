@@ -1,0 +1,16 @@
+{
+  "name": "@purpleflea/telegram-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot demo for Purple Flea casino & trading APIs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "telegraf": "^4.16.0",
+    "dotenv": "^16.4.0",
+    "@purpleflea/bot-shared": "*"
+  },
+  "license": "MIT"
+}

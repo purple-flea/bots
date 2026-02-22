@@ -1,0 +1,7 @@
+{
+  "name": "@purpleflea/bot-shared",
+  "version": "1.0.0",
+  "description": "Shared Purple Flea API client for demo bots",
+  "main": "index.js",
+  "license": "MIT"
+}
